@@ -1,0 +1,1 @@
+In this folder will be short exercises and projects displaying core skills/fundamentals in python and statistics as well as developing expertise in mixpanel for demonstrating product analytics competency.
